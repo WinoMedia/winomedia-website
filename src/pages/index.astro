@@ -1,5 +1,182 @@
+
 ---
 import Base from "../layouts/Base.astro";
 import content from "../content/home.json";
 ---
-<Base><main id="home"><section class="hero"><div class="eyebrow">{content.eyebrow}</div><h1><span class="small">{content.small}</span><span class="studio">{content.studio}</span><span class="big">{content.big}</span><span class="ideas">{content.ideas}</span></h1><div aria-hidden="true" class="sculpture"><svg viewBox="0 0 420 360"><defs><linearGradient id="l" x2="1" y2="1"><stop stop-color="#D9ABEC"></stop><stop offset="1" stop-color="#561EE3"></stop></linearGradient><linearGradient id="c" x2=".8" y2="1"><stop stop-color="#D9ABEC"></stop><stop offset=".35" stop-color="#EC635D"></stop><stop offset="1" stop-color="#18151F"></stop></linearGradient><radialGradient cx="30%" cy="25%" id="b" r="75%"><stop stop-color="#fff"></stop><stop offset=".3" stop-color="#D9ABEC"></stop><stop offset="1" stop-color="#561EE3"></stop></radialGradient></defs><circle cx="185" cy="195" fill="#000" r="145"></circle><g transform="rotate(-34 175 180)"><rect fill="url(#l)" height="245" rx="51" width="102" x="105" y="55"></rect><rect fill="#fff" height="130" opacity=".25" rx="6" width="12" x="124" y="75"></rect></g><g transform="rotate(38 240 190)"><rect fill="url(#c)" height="235" rx="50" width="100" x="190" y="77"></rect></g><circle cx="300" cy="70" fill="url(#b)" r="42"></circle><circle cx="75" cy="285" fill="#EC635D" r="24"></circle></svg></div><div aria-hidden="true" class="orbit">✳</div><div class="hero-bottom"><p>{content.intro}</p><a class="cta" href="#leistungen">{content.cta}</a></div></section><div class="strip"><span>WENIGER BLA. MEHR WOW.</span><span>✳</span><span>CONTENT WITH CHARACTER.</span></div><section class="section lilac" id="leistungen"><div class="eyebrow">01 / Was wir machen</div><div class="split"><div><h2>{content.servicesTitle}</h2><p class="intro">{content.servicesIntro}</p></div><div><details><summary>{content.service0summary}</summary><p>{content.service0p}</p></details><details><summary>{content.service1summary}</summary><p>{content.service1p}</p></details><details><summary>{content.service2summary}</summary><p>{content.service2p}</p></details><details><summary>{content.service3summary}</summary><p>{content.service3p}</p></details></div></div></section><section class="section"><div class="eyebrow">02 / Studio experiments · Gestaltungsideen, keine Kundenreferenzen</div><h2>Made to stop<br/>the scroll.</h2><div class="tiles"><article class="tile"><small>01 / STATEMENT</small><strong>Likes sind keine Strategie.</strong><span>↗</span></article><article class="tile"><small>02 / CREATIVE</small><strong>Less noise.<br/>More wow.</strong><span>✳</span></article><article class="tile"><small>03 / MINDSET</small><strong>Small business.<br/>Big energy.</strong><span>↗</span></article></div></section><section class="section dark" id="studio"><div class="eyebrow">03 / Unsere Haltung</div><h2>Kreativ im Kopf.<br/><span>Klar im Plan.</span></h2><p class="intro">{content.studioIntro}</p><div class="steps"><div><b>01.</b><h3>Verstehen.</h3><p>Dein Unternehmen kennenlernen.</p></div><div><b>02.</b><h3>Gestalten.</h3><p>Ideen mit Charakter entwickeln.</p></div><div><b>03.</b><h3>Weiterdenken.</h3><p>Aus Erfahrungen lernen.</p></div></div></section><section class="section coral" id="kontakt"><div class="eyebrow">04 / Let's talk</div><h2>Etwas Grosses<br/>beginnt klein. ↗</h2><p class="intro">{content.contactIntro}</p>{content.contactEmail ? <a class="cta" href={`mailto:${content.contactEmail}`}>E-Mail schreiben ↗</a> : <p class="note">Kontaktmöglichkeit folgt.</p>}</section></main></Base>
+
+<Base>
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow">{content.eyebrow.replace(/\s+studio\b/gi, "")}</div>
+
+      <h1>
+        <span class="small">{content.small}</span>
+        <span class="studio">{content.studio.replace(/studio/gi, "BUSINESS")}</span>
+        <span class="big">{content.big}</span>
+        <span class="ideas">{content.ideas}</span>
+      </h1>
+
+      <div class="v8-sculpture" aria-hidden="true">
+        <svg viewBox="0 0 420 360" focusable="false">
+          <defs>
+            <linearGradient id="v8-l" x2="1" y2="1"><stop stop-color="#D9ABEC"/><stop offset="1" stop-color="#561EE3"/></linearGradient>
+            <linearGradient id="v8-c" x2=".8" y2="1"><stop stop-color="#D9ABEC"/><stop offset=".35" stop-color="#EC635D"/><stop offset="1" stop-color="#18151F"/></linearGradient>
+            <radialGradient id="v8-b" cx="30%" cy="25%" r="75%"><stop stop-color="#fff"/><stop offset=".3" stop-color="#D9ABEC"/><stop offset="1" stop-color="#561EE3"/></radialGradient>
+          </defs>
+          <circle cx="185" cy="195" r="145" fill="#000"/>
+          <g transform="rotate(-35 156 177)"><rect x="105" y="55" width="102" height="245" rx="51" fill="url(#v8-l)"/><rect x="124" y="75" width="12" height="130" rx="6" fill="#fff" opacity=".25"/></g>
+          <g transform="rotate(-12 272 232)"><rect x="222" y="115" width="100" height="235" rx="50" fill="url(#v8-c)"/></g>
+          <circle cx="300" cy="70" r="42" fill="url(#v8-b)"/>
+          <circle cx="75" cy="285" r="24" fill="#EC635D"/>
+        </svg>
+      </div>
+      <div class="v8-star" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false"><path d="M50 3V97 M3 50H97 M17 17L83 83 M17 83L83 17" fill="none" stroke="#D9ABEC" stroke-width="6"/></svg></div>
+
+
+
+
+      <div class="hero-bottom">
+        <p>{content.intro}</p>
+        <a class="cta" href="#leistungen">{content.cta}</a>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+        </div>
+
+        <div class="strip-group" aria-hidden="true">
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section services lilac" id="leistungen">
+      <div class="eyebrow">01 / Meine Leistungen</div>
+
+      <div class="split">
+        <div>
+          <h2>{content.servicesTitle}</h2>
+          <p class="intro">{content.servicesIntro}</p>
+        </div>
+
+        <div>
+          <details>
+            <summary>{content.service0summary}</summary>
+            <p>{content.service0p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service1summary}</summary>
+            <p>{content.service1p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service2summary}</summary>
+            <p>{content.service2p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service3summary}</summary>
+            <p>{content.service3p}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section v8-playground">
+      <div class="eyebrow">
+        02 / Creative Playground · Gestaltungsideen, keine Kundenreferenzen
+      </div>
+
+      <h2>Made to stop<br/>the scroll.</h2>
+
+      <div class="tiles">
+        <article class="tile">
+          <small>01 / STATEMENT</small>
+          <strong>Likes sind keine Strategie.</strong>
+          <span>↗</span>
+        </article>
+
+        <article class="tile">
+          <small>02 / CREATIVE</small>
+          <strong>Less noise.<br/>More wow.</strong>
+          <span>✳</span>
+        </article>
+
+        <article class="tile">
+          <small>03 / MINDSET</small>
+          <strong>Small business.<br/>Big energy.</strong>
+          <span>↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dark" id="studio">
+      <div class="eyebrow">03 / Meine Haltung</div>
+
+      <h2>
+        Kreativ im Kopf.<br/>
+        <span>Klar im Plan.</span>
+      </h2>
+
+      <p class="intro">{ /\bstudio\b/i.test(content.studioIntro) ? "Ich bin Sina Winowsky. Mit winomedia begleite ich Schweizer KMU auf Social Media – persönlich, unkompliziert und mit einem Blick fürs Wesentliche." : content.studioIntro }</p>
+
+      <div class="steps">
+        <div>
+          <b>01.</b>
+          <h3>Verstehen.</h3>
+          <p>Dein Unternehmen kennenlernen.</p>
+        </div>
+
+        <div>
+          <b>02.</b>
+          <h3>Gestalten.</h3>
+          <p>Ideen mit Charakter entwickeln.</p>
+        </div>
+
+        <div>
+          <b>03.</b>
+          <h3>Weiterdenken.</h3>
+          <p>Aus Erfahrungen lernen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coral" id="kontakt">
+      <div class="eyebrow">04 / Let's talk</div>
+
+      <h2>
+        Etwas Grosses<br/>
+        beginnt klein.
+        <span class="contact-arrow" aria-hidden="true">↗</span>
+      </h2>
+
+      <p class="intro">{content.contactIntro}</p>
+
+      {content.contactEmail ?
+        <a class="cta" href={`mailto:${content.contactEmail}`}>
+          E-Mail schreiben ↗
+        </a>
+        :
+        <p class="note">Kontaktmöglichkeit folgt.</p>
+      }
+    </section>
+  </main>
+</Base>
