@@ -30,36 +30,71 @@ import content from "../content/home.json";
       <div aria-hidden="true" class="sculpture">
         <svg viewBox="0 0 420 360">
           <defs>
-            <linearGradient id="l" x2="1" y2="1">
-              <stop stop-color="#D9ABEC"></stop>
-              <stop offset="1" stop-color="#561EE3"></stop>
+            <linearGradient id="brand-lilac" x1="0%" y1="10%" x2="100%" y2="70%">
+              <stop stop-color="#FFF1FF"/>
+              <stop offset=".25" stop-color="#D9ABEC"/>
+              <stop offset=".6" stop-color="#A26AE0"/>
+              <stop offset="1" stop-color="#35118F"/>
             </linearGradient>
-            <linearGradient id="c" x2=".8" y2="1">
-              <stop stop-color="#D9ABEC"></stop>
-              <stop offset=".35" stop-color="#EC635D"></stop>
-              <stop offset="1" stop-color="#18151F"></stop>
+
+            <linearGradient id="brand-purple" x1="0%" y1="0%" x2="100%" y2="80%">
+              <stop stop-color="#FFE5FF"/>
+              <stop offset=".35" stop-color="#D9ABEC"/>
+              <stop offset="1" stop-color="#561EE3"/>
             </linearGradient>
-            <radialGradient cx="30%" cy="25%" id="b" r="75%">
-              <stop stop-color="#fff"></stop>
-              <stop offset=".3" stop-color="#D9ABEC"></stop>
-              <stop offset="1" stop-color="#561EE3"></stop>
+
+            <linearGradient id="brand-coral" x1="0%" y1="0%" x2="100%" y2="80%">
+              <stop stop-color="#FFD0BF"/>
+              <stop offset=".35" stop-color="#EC635D"/>
+              <stop offset="1" stop-color="#652637"/>
+            </linearGradient>
+
+            <radialGradient id="brand-orb" cx="25%" cy="20%" r="80%">
+              <stop stop-color="#FFFFFF"/>
+              <stop offset=".35" stop-color="#D9ABEC"/>
+              <stop offset="1" stop-color="#561EE3"/>
             </radialGradient>
           </defs>
 
-          <circle cx="185" cy="195" fill="#000" r="145"></circle>
+          <circle cx="185" cy="195" r="145" fill="#08070B"/>
 
           <g class="sculpture-shape">
-            <g transform="rotate(-34 175 180)">
-              <rect fill="url(#l)" height="245" rx="51" width="102" x="105" y="55"></rect>
-              <rect fill="#fff" height="130" opacity=".25" rx="6" width="12" x="124" y="75"></rect>
-            </g>
-            <g transform="rotate(38 240 190)">
-              <rect fill="url(#c)" height="235" rx="50" width="100" x="190" y="77"></rect>
+            <g transform="rotate(-13 185 190)">
+
+              <g class="brand-pill brand-pill-one">
+                <rect x="76" y="76" width="68" height="218"
+                  rx="34" fill="url(#brand-lilac)"/>
+                <path d="M93 120V190" stroke="#FFFFFF"
+                  stroke-width="6" opacity=".28"
+                  stroke-linecap="round"/>
+              </g>
+
+              <g class="brand-pill brand-pill-two">
+                <rect x="151" y="76" width="68" height="218"
+                  rx="34" fill="url(#brand-purple)"/>
+                <path d="M168 120V190" stroke="#FFFFFF"
+                  stroke-width="6" opacity=".30"
+                  stroke-linecap="round"/>
+              </g>
+
+              <g class="brand-pill brand-pill-three">
+                <rect x="226" y="76" width="68" height="218"
+                  rx="34" fill="url(#brand-coral)"/>
+                <path d="M243 120V190" stroke="#FFFFFF"
+                  stroke-width="6" opacity=".25"
+                  stroke-linecap="round"/>
+              </g>
+
             </g>
           </g>
 
-          <circle class="orb orb-large" cx="300" cy="70" fill="url(#b)" r="42"></circle>
-          <circle class="orb orb-small" cx="75" cy="285" fill="#EC635D" r="24"></circle>
+          <circle class="orb orb-large"
+            cx="320" cy="65" r="35"
+            fill="url(#brand-orb)"/>
+
+          <circle class="orb orb-small"
+            cx="65" cy="300" r="18"
+            fill="#EC635D"/>
         </svg>
       </div>
 
