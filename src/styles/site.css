@@ -390,3 +390,294 @@ details[open] > p {
     animation: none !important;
   }
 }
+
+/* =========================================
+   WINOMEDIA V6.4 – MOTION IDENTITY
+   ========================================= */
+
+.motion-identity {
+  position: absolute;
+  width: 27%;
+  left: 7%;
+  bottom: 17%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.motion-identity svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--heading, Arial, sans-serif);
+}
+
+/* Phase 1 und 2 – Marke und Strategie */
+
+.motion-brand-data {
+  animation: wmBrandData 16s infinite;
+}
+
+@keyframes wmBrandData {
+  0%, 46% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50%, 96% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo verwandelt sich in Balkendiagramm */
+
+.motion-bar {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: wmBarMorph 16s
+    cubic-bezier(.65, 0, .35, 1) infinite;
+}
+
+.motion-bar-one {
+  --bar-height: .42;
+}
+
+.motion-bar-two {
+  --bar-height: .72;
+}
+
+.motion-bar-three {
+  --bar-height: 1;
+}
+
+@keyframes wmBarMorph {
+  0%, 20% {
+    transform: scaleY(1);
+  }
+  30%, 46% {
+    transform: scaleY(var(--bar-height));
+  }
+  52%, 100% {
+    transform: scaleY(1);
+  }
+}
+
+/* Diagrammraster erscheint */
+
+.motion-grid {
+  animation: wmGrid 16s infinite;
+}
+
+@keyframes wmGrid {
+  0%, 20% {
+    opacity: 0;
+  }
+  30%, 46% {
+    opacity: .15;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Wechsel der Beschriftungen */
+
+.motion-label-brand {
+  animation: wmLabelBrand 16s infinite;
+}
+
+@keyframes wmLabelBrand {
+  0%, 20% {
+    opacity: 1;
+  }
+  25%, 96% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.motion-label-data {
+  animation: wmLabelData 16s infinite;
+}
+
+@keyframes wmLabelData {
+  0%, 22% {
+    opacity: 0;
+  }
+  30%, 46% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Phase 3 – Content mit Charakter */
+
+.motion-content {
+  opacity: 0;
+  animation: wmContent 16s infinite;
+}
+
+@keyframes wmContent {
+  0%, 46% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  51%, 70% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  75%, 100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+.motion-post {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wmPostMove 4s ease-in-out infinite;
+}
+
+@keyframes wmPostMove {
+  0%, 100% {
+    transform: rotate(-9deg) translateY(3px);
+  }
+  50% {
+    transform: rotate(-3deg) translateY(-6px);
+  }
+}
+
+/* Phase 4 – Analyse und Entwicklung */
+
+.motion-growth {
+  opacity: 0;
+  animation: wmGrowth 16s infinite;
+}
+
+@keyframes wmGrowth {
+  0%, 71% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  76%, 95% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  99%, 100% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+/* Analysekurve zeichnet sich selbst */
+
+.motion-curve {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: wmDrawCurve 16s infinite;
+}
+
+@keyframes wmDrawCurve {
+  0%, 75% {
+    stroke-dashoffset: 1;
+  }
+  88%, 98% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 1;
+  }
+}
+
+.motion-points {
+  opacity: 0;
+  animation: wmPoints 16s infinite;
+}
+
+@keyframes wmPoints {
+  0%, 86% {
+    opacity: 0;
+  }
+  90%, 96% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Fortschrittsanzeige */
+
+.motion-progress {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: wmProgress 16s linear infinite;
+}
+
+@keyframes wmProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Mobile Darstellung */
+
+@media (max-width: 760px) {
+
+  .motion-identity {
+    width: 36%;
+    left: 7%;
+    top: 44vw;
+    bottom: auto;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .motion-identity {
+    width: 33%;
+    left: 7%;
+    top: 46vw;
+  }
+
+}
+
+/* Barrierefreiheit – reduzierte Bewegung */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .motion-identity * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .motion-brand-data,
+  .motion-label-brand {
+    opacity: 1;
+  }
+
+  .motion-content,
+  .motion-growth,
+  .motion-label-data,
+  .motion-grid,
+  .motion-progress {
+    opacity: 0;
+  }
+
+  .motion-bar {
+    transform: none;
+  }
+
+}
