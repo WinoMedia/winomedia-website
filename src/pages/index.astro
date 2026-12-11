@@ -90,23 +90,6 @@ import content from "../content/home.json";
   }
 </script>
 
-  document.querySelectorAll<SVGPathElement>('.playful-piece').forEach((piece,i)=>{
-    let active: Animation | undefined;
-    function bounce(){
-      active?.cancel();
-      const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      active=piece.animate(reduced ? [{opacity:.65},{opacity:1}] : [
-        {transform:'translate(0,0)'},
-        {transform:`translate(${[-65,0,65][i]}px,${[-45,-85,-45][i]}px) rotate(${[-30,40,30][i]}deg)`,offset:.38},
-        {transform:'translate(0,8px) rotate(-4deg)',offset:.8},
-        {transform:'translate(0,0)'}
-      ],{duration:reduced?180:950,easing:'ease-in-out'});
-    }
-    piece.addEventListener('click',bounce);
-    piece.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bounce();}});
-  });
-</script>
-
 
       <div class="hero-bottom">
         <p>{content.intro}</p>
