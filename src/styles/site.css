@@ -455,3 +455,63 @@ details[open] > p {
   }
 
 }
+
+/* =========================================
+   WINOMEDIA V6.7 – FINAL MOTION REFINEMENT
+   ========================================= */
+
+/* Elegante Kontur in Soft Lilac */
+
+.motion-bar-three {
+  stroke: #D9ABEC;
+  stroke-width: 5;
+}
+
+.motion-points circle:nth-child(2) {
+  stroke: #D9ABEC;
+  stroke-width: 4;
+}
+
+/* Mobile Feinschliff */
+
+@media (max-width: 760px) {
+
+  .motion-identity {
+    width: 41%;
+    left: 6%;
+    top: 45vw;
+    bottom: auto;
+  }
+
+  .motion-identity text {
+    font-size: 32px;
+  }
+
+  .motion-post text {
+    font-size: 34px;
+  }
+
+  .hero-star {
+    top: 50vw;
+    left: 4%;
+    width: 5vw;
+    bottom: auto;
+  }
+
+}
+
+/* Kleine Smartphones */
+
+@media (max-width: 360px) {
+
+  .motion-identity {
+    width: 37%;
+    top: 47vw;
+  }
+
+  .hero-star {
+    top: 52vw;
+    width: 4.5vw;
+  }
+
+}
