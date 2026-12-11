@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: DEIN-GITHUB-NAME/DEIN-REPOSITORY
+  repo: WinoMedia/winomedia-website
   branch: main
   base_url: https://DEIN-OAUTH-DIENST.example
   auth_endpoint: auth
@@ -20,16 +20,16 @@ collections:
       label: Dachzeile
       widget: string
     - name: small
-      label: Hero small
+      label: Headline Zeile 1
       widget: string
     - name: studio
-      label: Hero studio
+      label: Headline Zeile 2
       widget: string
     - name: big
-      label: Hero big
+      label: Headline Zeile 3
       widget: string
     - name: ideas
-      label: Hero ideas
+      label: Headline Zeile 4
       widget: string
     - name: intro
       label: Einleitung
@@ -44,7 +44,7 @@ collections:
       label: Leistungen Einleitung
       widget: text
     - name: studioIntro
-      label: Studio Text
+      label: Über mich – Text
       widget: text
     - name: contactIntro
       label: Kontakt Einleitung
@@ -88,7 +88,7 @@ collections:
       label: Text
       widget: text
   - name: studio
-    label: Studio
+    label: Über mich
     file: src/content/studio.json
     fields:
     - name: title
