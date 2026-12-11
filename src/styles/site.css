@@ -258,3 +258,71 @@ details[open] > p {
     display: none;
   }
 }
+
+/* WinoMedia V6.2 – Mobile Optimierung */
+
+@media (max-width: 760px) {
+
+  .hero h1 {
+    font-size: 12vw;
+    line-height: 1.04;
+    letter-spacing: -.075em;
+    margin: 7vw 0 9vw;
+  }
+
+  .sculpture {
+    width: 29%;
+    left: 9%;
+    top: auto;
+    bottom: auto;
+    top: 43vw;
+  }
+
+  .hero-star {
+    width: 7vw;
+    left: 5%;
+    top: 39vw;
+    bottom: auto;
+  }
+
+  .hero-bottom {
+    padding-top: 24px;
+    gap: 20px;
+  }
+
+  #menu {
+    border: 1px solid rgba(255,255,255,.6);
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    transition: background .25s, color .25s;
+  }
+
+  #menu:hover,
+  #menu[aria-expanded="true"] {
+    background: white;
+    color: var(--v);
+  }
+
+  .hero .cta {
+    padding: 17px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+
+  .hero h1 {
+    font-size: 11.5vw;
+  }
+
+  .sculpture {
+    top: 46vw;
+    width: 27%;
+  }
+
+  .hero-star {
+    top: 42vw;
+    width: 6vw;
+  }
+}
