@@ -1,0 +1,119 @@
+backend:
+  name: github
+  repo: DEIN-GITHUB-NAME/DEIN-REPOSITORY
+  branch: main
+  base_url: https://DEIN-OAUTH-DIENST.example
+  auth_endpoint: auth
+local_backend: true
+publish_mode: editorial_workflow
+media_folder: public/uploads
+public_folder: /uploads
+collections:
+- name: pages
+  label: Website
+  files:
+  - name: home
+    label: Startseite
+    file: src/content/home.json
+    fields:
+    - name: eyebrow
+      label: Dachzeile
+      widget: string
+    - name: small
+      label: Hero small
+      widget: string
+    - name: studio
+      label: Hero studio
+      widget: string
+    - name: big
+      label: Hero big
+      widget: string
+    - name: ideas
+      label: Hero ideas
+      widget: string
+    - name: intro
+      label: Einleitung
+      widget: text
+    - name: cta
+      label: Hero Button
+      widget: string
+    - name: servicesTitle
+      label: Leistungen Titel
+      widget: text
+    - name: servicesIntro
+      label: Leistungen Einleitung
+      widget: text
+    - name: studioIntro
+      label: Studio Text
+      widget: text
+    - name: contactIntro
+      label: Kontakt Einleitung
+      widget: text
+    - name: service0summary
+      label: Leistung 1 summary
+      widget: string
+    - name: service0p
+      label: Leistung 1 p
+      widget: text
+    - name: service1summary
+      label: Leistung 2 summary
+      widget: string
+    - name: service1p
+      label: Leistung 2 p
+      widget: text
+    - name: service2summary
+      label: Leistung 3 summary
+      widget: string
+    - name: service2p
+      label: Leistung 3 p
+      widget: text
+    - name: service3summary
+      label: Leistung 4 summary
+      widget: string
+    - name: service3p
+      label: Leistung 4 p
+      widget: text
+    - name: contactEmail
+      label: Öffentliche Kontakt-E-Mail (optional)
+      widget: string
+      required: false
+  - name: leistungen
+    label: Leistungen
+    file: src/content/leistungen.json
+    fields:
+    - name: title
+      label: Titel
+      widget: string
+    - name: body
+      label: Text
+      widget: text
+  - name: studio
+    label: Studio
+    file: src/content/studio.json
+    fields:
+    - name: title
+      label: Titel
+      widget: string
+    - name: body
+      label: Text
+      widget: text
+  - name: insights
+    label: Insights
+    file: src/content/insights.json
+    fields:
+    - name: title
+      label: Titel
+      widget: string
+    - name: body
+      label: Text
+      widget: text
+  - name: datenschutz
+    label: Datenschutz
+    file: src/content/datenschutz.json
+    fields:
+    - name: title
+      label: Titel
+      widget: string
+    - name: body
+      label: Text
+      widget: text

@@ -1,14 +1,20 @@
 {
-  "name": "winomedia-website",
-  "version": "1.0.0",
+  "name": "winomedia-v5",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "cms": "decap-server"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "astro": "^5.0.0",
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/space-grotesk": "^5.0.0",
+    "@fontsource/inter": "^5.0.0"
+  },
+  "devDependencies": {
+    "decap-server": "^3.0.0"
   }
 }
-
