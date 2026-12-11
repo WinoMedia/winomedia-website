@@ -326,3 +326,67 @@ details[open] > p {
     width: 6vw;
   }
 }
+
+/* =================================
+   WINOMEDIA – BRAND IN MOTION
+   ================================= */
+
+/* Individuelle Bewegung der Logo-Elemente */
+
+.brand-pill {
+  animation: brandPulse 4.8s ease-in-out infinite;
+}
+
+.brand-pill-one {
+  animation-delay: 0s;
+}
+
+.brand-pill-two {
+  animation-delay: -1.6s;
+}
+
+.brand-pill-three {
+  animation-delay: -3.2s;
+}
+
+@keyframes brandPulse {
+  0%, 100% {
+    transform: translateY(5px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* Sanftes Schweben der gesamten Skulptur */
+
+.sculpture svg {
+  animation: brandFloat 6s ease-in-out infinite;
+  overflow: visible;
+}
+
+@keyframes brandFloat {
+  0%, 100% {
+    transform: translateY(4px) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(3deg);
+  }
+}
+
+/* Mobile Feinabstimmung */
+
+@media (max-width: 760px) {
+  .brand-pill {
+    animation-duration: 5.5s;
+  }
+}
+
+/* Barrierefreiheit */
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-pill,
+  .sculpture svg {
+    animation: none !important;
+  }
+}
