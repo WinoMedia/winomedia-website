@@ -386,3 +386,72 @@ details[open] > p {
   .motion-label-data, .motion-progress { opacity: 0; }
   .motion-bar { transform: none; }
 }
+
+/* =========================================
+   WINOMEDIA V6.6 – FREE MOTION
+   ========================================= */
+
+.motion-identity {
+  width: 28%;
+  left: 8%;
+  bottom: 17%;
+}
+
+.motion-identity svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Markante Beschriftungen */
+
+.motion-identity text {
+  font-family: var(--heading);
+  font-weight: 800;
+}
+
+/* Rotierender Stern */
+
+.hero-star {
+  left: 4%;
+  bottom: 46%;
+  width: clamp(25px, 3.5vw, 55px);
+}
+
+/* Mobile Optimierung */
+
+@media (max-width: 760px) {
+
+  .motion-identity {
+    width: 35%;
+    left: 6%;
+    top: 44vw;
+    bottom: auto;
+  }
+
+  .hero-star {
+    width: 5.5vw;
+    left: 4%;
+    top: 43vw;
+    bottom: auto;
+  }
+
+}
+
+/* Kleine Smartphones */
+
+@media (max-width: 360px) {
+
+  .motion-identity {
+    width: 32%;
+    left: 6%;
+    top: 46vw;
+  }
+
+  .hero-star {
+    width: 5vw;
+    top: 45vw;
+  }
+
+}
