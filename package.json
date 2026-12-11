@@ -12,7 +12,8 @@
     "astro": "^5.0.0",
     "@fontsource/anton": "^5.0.0",
     "@fontsource/space-grotesk": "^5.0.0",
-    "@fontsource/inter": "^5.0.0"
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/unbounded": "^5.0.0"
   },
   "devDependencies": {
     "decap-server": "^3.0.0"

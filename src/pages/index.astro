@@ -1,5 +1,181 @@
+
 ---
 import Base from "../layouts/Base.astro";
 import content from "../content/home.json";
 ---
-<Base><main id="home"><section class="hero"><div class="eyebrow">{content.eyebrow}</div><h1><span class="small">{content.small}</span><span class="studio">{content.studio}</span><span class="big">{content.big}</span><span class="ideas">{content.ideas}</span></h1><div aria-hidden="true" class="sculpture"><svg viewBox="0 0 420 360"><defs><linearGradient id="l" x2="1" y2="1"><stop stop-color="#D9ABEC"></stop><stop offset="1" stop-color="#561EE3"></stop></linearGradient><linearGradient id="c" x2=".8" y2="1"><stop stop-color="#D9ABEC"></stop><stop offset=".35" stop-color="#EC635D"></stop><stop offset="1" stop-color="#18151F"></stop></linearGradient><radialGradient cx="30%" cy="25%" id="b" r="75%"><stop stop-color="#fff"></stop><stop offset=".3" stop-color="#D9ABEC"></stop><stop offset="1" stop-color="#561EE3"></stop></radialGradient></defs><circle cx="185" cy="195" fill="#000" r="145"></circle><g transform="rotate(-34 175 180)"><rect fill="url(#l)" height="245" rx="51" width="102" x="105" y="55"></rect><rect fill="#fff" height="130" opacity=".25" rx="6" width="12" x="124" y="75"></rect></g><g transform="rotate(38 240 190)"><rect fill="url(#c)" height="235" rx="50" width="100" x="190" y="77"></rect></g><circle cx="300" cy="70" fill="url(#b)" r="42"></circle><circle cx="75" cy="285" fill="#EC635D" r="24"></circle></svg></div><div aria-hidden="true" class="orbit">✳</div><div class="hero-bottom"><p>{content.intro}</p><a class="cta" href="#leistungen">{content.cta}</a></div></section><div class="strip"><span>WENIGER BLA. MEHR WOW.</span><span>✳</span><span>CONTENT WITH CHARACTER.</span></div><section class="section lilac" id="leistungen"><div class="eyebrow">01 / Was wir machen</div><div class="split"><div><h2>{content.servicesTitle}</h2><p class="intro">{content.servicesIntro}</p></div><div><details><summary>{content.service0summary}</summary><p>{content.service0p}</p></details><details><summary>{content.service1summary}</summary><p>{content.service1p}</p></details><details><summary>{content.service2summary}</summary><p>{content.service2p}</p></details><details><summary>{content.service3summary}</summary><p>{content.service3p}</p></details></div></div></section><section class="section"><div class="eyebrow">02 / Studio experiments · Gestaltungsideen, keine Kundenreferenzen</div><h2>Made to stop<br/>the scroll.</h2><div class="tiles"><article class="tile"><small>01 / STATEMENT</small><strong>Likes sind keine Strategie.</strong><span>↗</span></article><article class="tile"><small>02 / CREATIVE</small><strong>Less noise.<br/>More wow.</strong><span>✳</span></article><article class="tile"><small>03 / MINDSET</small><strong>Small business.<br/>Big energy.</strong><span>↗</span></article></div></section><section class="section dark" id="studio"><div class="eyebrow">03 / Unsere Haltung</div><h2>Kreativ im Kopf.<br/><span>Klar im Plan.</span></h2><p class="intro">{content.studioIntro}</p><div class="steps"><div><b>01.</b><h3>Verstehen.</h3><p>Dein Unternehmen kennenlernen.</p></div><div><b>02.</b><h3>Gestalten.</h3><p>Ideen mit Charakter entwickeln.</p></div><div><b>03.</b><h3>Weiterdenken.</h3><p>Aus Erfahrungen lernen.</p></div></div></section><section class="section coral" id="kontakt"><div class="eyebrow">04 / Let's talk</div><h2>Etwas Grosses<br/>beginnt klein. ↗</h2><p class="intro">{content.contactIntro}</p>{content.contactEmail ? <a class="cta" href={`mailto:${content.contactEmail}`}>E-Mail schreiben ↗</a> : <p class="note">Kontaktmöglichkeit folgt.</p>}</section></main></Base>
+
+<Base>
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow">{content.eyebrow}</div>
+
+      <h1>
+        <span class="small">{content.small}</span>
+        <span class="studio">{content.studio}</span>
+        <span class="big">{content.big}</span>
+        <span class="ideas">{content.ideas}</span>
+      </h1>
+
+      <div class="playful-brand">
+  <svg role="img" viewBox="-100 -100 711 595" aria-label="WinoMedia Bildzeichen" fill-rule="evenodd">
+    <g class="playful-float playful-float-1"><path class="playful-piece" fill="#D9ABEC" d="M 98.50,391.55 L 90.50,391.74 L 81.50,390.84 L 71.50,388.68 L 62.50,385.66 L 54.50,381.86 L 47.50,377.64 L 39.50,371.52 L 33.50,365.87 L 26.26,357.50 L 21.41,350.50 L 16.34,341.50 L 13.18,334.50 L 10.28,326.50 L 7.19,314.50 L 6.16,308.50 L 5.25,300.50 L 5.02,295.50 L 5.00,91.50 L 5.19,86.50 L 6.10,79.50 L 8.10,70.50 L 10.36,63.50 L 13.28,56.50 L 16.43,50.50 L 20.16,44.50 L 25.45,37.50 L 29.50,33.00 L 35.50,27.28 L 40.50,23.25 L 46.50,19.17 L 51.50,16.25 L 55.50,14.24 L 62.50,11.29 L 68.50,9.31 L 77.50,7.19 L 84.50,6.21 L 89.50,5.97 L 100.50,6.12 L 108.50,7.16 L 117.50,9.24 L 123.50,11.20 L 130.50,14.14 L 138.50,18.43 L 144.50,22.36 L 153.18,29.50 L 159.50,36.02 L 164.70,42.50 L 169.83,50.50 L 173.86,58.50 L 175.88,63.50 L 177.86,69.50 L 179.80,77.50 L 180.84,84.50 L 181.17,91.50 L 181.18,293.50 L 180.82,302.50 L 179.76,310.50 L 176.80,323.50 L 174.85,329.50 L 171.62,337.50 L 168.71,343.50 L 164.61,350.50 L 159.72,357.50 L 155.59,362.50 L 147.50,370.64 L 142.50,374.77 L 135.50,379.63 L 129.50,382.99 L 123.50,385.85 L 121.50,386.24 L 120.50,386.95 L 118.50,387.70 L 110.50,389.88 L 105.50,390.83 L 98.50,391.55 Z"/></g>
+    <g class="playful-float playful-float-2"><path class="playful-piece" fill="#EC635D" d="M 237.50,394.58 L 232.50,395.00 L 214.50,394.83 L 202.50,392.79 L 191.50,389.67 L 182.50,385.93 L 176.50,382.92 L 171.50,379.95 L 165.50,375.88 L 161.50,372.74 L 156.79,368.50 L 156.05,367.50 L 158.02,365.50 L 162.91,359.50 L 167.82,352.50 L 170.81,347.50 L 174.87,339.50 L 175.08,338.50 L 177.00,334.50 L 177.15,333.50 L 177.79,332.50 L 181.00,322.50 L 181.02,321.50 L 182.00,318.50 L 183.14,311.50 L 183.75,309.50 L 184.10,304.50 L 184.77,300.50 L 185.00,295.50 L 185.00,94.50 L 186.11,85.50 L 188.21,76.50 L 191.21,67.50 L 195.16,58.50 L 200.25,49.50 L 204.40,43.50 L 209.17,37.50 L 219.05,27.50 L 225.50,22.17 L 234.50,16.18 L 243.50,11.40 L 251.50,8.04 L 260.50,5.30 L 265.50,4.19 L 273.50,3.02 L 285.50,2.68 L 298.50,3.29 L 308.50,5.21 L 315.50,7.14 L 323.50,10.10 L 330.50,13.35 L 337.50,17.27 L 343.50,21.29 L 351.17,27.50 L 353.28,29.50 L 353.75,30.50 L 348.00,36.50 L 347.77,37.50 L 345.00,40.50 L 344.86,41.50 L 343.00,43.50 L 342.81,44.50 L 341.00,46.50 L 340.93,47.50 L 340.00,48.50 L 339.81,49.50 L 338.00,51.50 L 337.99,52.50 L 337.00,53.50 L 336.99,54.50 L 336.00,55.50 L 335.99,56.50 L 335.00,57.50 L 334.80,59.50 L 334.00,60.50 L 333.93,61.50 L 333.00,62.50 L 332.99,63.50 L 332.71,64.50 L 332.00,65.50 L 331.96,66.50 L 331.00,67.50 L 330.96,69.50 L 330.00,70.50 L 329.75,73.50 L 329.00,74.50 L 328.70,77.50 L 328.00,78.50 L 327.77,81.50 L 327.00,82.50 L 326.85,86.50 L 326.00,87.50 L 325.80,94.50 L 325.67,95.50 L 325.00,96.50 L 325.00,299.50 L 324.86,303.50 L 323.80,311.50 L 321.76,320.50 L 319.93,326.50 L 316.83,334.50 L 313.94,340.50 L 309.94,347.50 L 305.91,353.50 L 301.50,359.06 L 295.50,365.72 L 286.50,373.75 L 279.50,378.87 L 271.50,383.72 L 265.50,386.73 L 257.50,389.94 L 251.50,391.82 L 242.50,393.85 L 237.50,394.58 Z"/></g>
+    <g class="playful-float playful-float-3"><path class="playful-piece" fill="#561EE3" stroke="#D9ABEC" stroke-width="10" d="M 420.50,391.56 L 414.50,391.62 L 404.50,390.81 L 394.50,388.80 L 385.50,385.88 L 376.50,381.85 L 369.50,377.81 L 363.50,373.60 L 356.50,367.66 L 349.50,360.24 L 344.30,353.50 L 339.38,345.50 L 336.40,339.50 L 333.23,331.50 L 330.33,320.50 L 329.12,312.50 L 328.82,304.50 L 328.85,103.50 L 329.15,95.50 L 330.17,87.50 L 331.31,81.50 L 333.09,74.50 L 335.35,67.50 L 338.16,60.50 L 342.14,52.50 L 346.38,45.50 L 350.50,39.79 L 354.89,34.50 L 359.70,29.50 L 365.50,24.30 L 372.50,19.16 L 377.50,16.11 L 385.50,12.09 L 390.50,10.14 L 401.50,7.18 L 408.50,6.13 L 415.50,5.86 L 424.50,6.11 L 431.50,7.13 L 440.50,9.35 L 448.50,12.18 L 458.50,17.23 L 464.50,21.16 L 472.35,27.50 L 479.50,34.72 L 485.73,42.50 L 489.68,48.50 L 494.50,57.54 L 498.68,67.50 L 501.71,77.50 L 503.77,87.50 L 504.85,96.50 L 505.11,104.50 L 505.10,305.50 L 504.69,313.50 L 503.80,319.50 L 501.91,327.50 L 498.83,336.50 L 496.58,341.50 L 492.84,348.50 L 489.61,353.50 L 486.68,357.50 L 480.61,364.50 L 477.50,367.58 L 471.50,372.77 L 464.50,377.77 L 459.50,380.75 L 453.50,383.77 L 448.50,385.86 L 442.50,387.90 L 435.50,389.73 L 429.50,390.80 L 420.50,391.56 Z"/></g>
+  </svg>
+</div>
+<style>
+.playful-brand {position:absolute;left:8%;bottom:17%;width:28%;z-index:1;text-align:center;pointer-events:none;}
+.playful-brand svg {display:block;width:100%;height:auto;overflow:visible;animation:brand-float 7s ease-in-out infinite;}
+@keyframes brand-float {0%,100% {transform:translateY(0);} 50% {transform:translateY(-3px);}}
+@media(max-width:760px) {.playful-brand {width:41%;left:6%;top:45vw;bottom:auto;}}
+@media(max-width:360px) {.playful-brand {width:37%;top:47vw;}}
+@media(prefers-reduced-motion:reduce) {.playful-brand svg {animation:none;}}
+</style>
+
+
+
+      <div class="hero-bottom">
+        <p>{content.intro}</p>
+        <a class="cta" href="#leistungen">{content.cta}</a>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+        </div>
+
+        <div class="strip-group" aria-hidden="true">
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+          <span>WENIGER BLA. MEHR WOW.</span>
+          <span>✳</span>
+          <span>CONTENT WITH CHARACTER.</span>
+          <span>✳</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section services" id="leistungen">
+      <div class="eyebrow">01 / Meine Leistungen</div>
+
+      <div class="split">
+        <div>
+          <h2>{content.servicesTitle}</h2>
+          <p class="intro">{content.servicesIntro}</p>
+        </div>
+
+        <div>
+          <details>
+            <summary>{content.service0summary}</summary>
+            <p>{content.service0p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service1summary}</summary>
+            <p>{content.service1p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service2summary}</summary>
+            <p>{content.service2p}</p>
+          </details>
+
+          <details>
+            <summary>{content.service3summary}</summary>
+            <p>{content.service3p}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="eyebrow">
+        02 / Creative Playground · Gestaltungsideen, keine Kundenreferenzen
+      </div>
+
+      <h2>Made to stop<br/>the scroll.</h2>
+
+      <div class="tiles">
+        <article class="tile">
+          <small>01 / STATEMENT</small>
+          <strong>Likes sind keine Strategie.</strong>
+          <span>↗</span>
+        </article>
+
+        <article class="tile">
+          <small>02 / CREATIVE</small>
+          <strong>Less noise.<br/>More wow.</strong>
+          <span>✳</span>
+        </article>
+
+        <article class="tile">
+          <small>03 / MINDSET</small>
+          <strong>Small business.<br/>Big energy.</strong>
+          <span>↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dark" id="studio">
+      <div class="eyebrow">03 / Meine Haltung</div>
+
+      <h2>
+        Kreativ im Kopf.<br/>
+        <span>Klar im Plan.</span>
+      </h2>
+
+      <p class="intro">{content.studioIntro}</p>
+
+      <div class="steps">
+        <div>
+          <b>01.</b>
+          <h3>Verstehen.</h3>
+          <p>Dein Unternehmen kennenlernen.</p>
+        </div>
+
+        <div>
+          <b>02.</b>
+          <h3>Gestalten.</h3>
+          <p>Ideen mit Charakter entwickeln.</p>
+        </div>
+
+        <div>
+          <b>03.</b>
+          <h3>Weiterdenken.</h3>
+          <p>Aus Erfahrungen lernen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coral" id="kontakt">
+      <div class="eyebrow">04 / Let's talk</div>
+
+      <h2>
+        Etwas Grosses<br/>
+        beginnt klein.
+        <span class="contact-arrow" aria-hidden="true">↗</span>
+      </h2>
+
+      <p class="intro">{content.contactIntro}</p>
+
+      {content.contactEmail ?
+        <a class="cta" href={`mailto:${content.contactEmail}`}>
+          E-Mail schreiben ↗
+        </a>
+        :
+        <p class="note">Kontaktmöglichkeit folgt.</p>
+      }
+    </section>
+  </main>
+</Base>

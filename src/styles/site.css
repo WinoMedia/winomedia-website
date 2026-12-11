@@ -1,7 +1,517 @@
+/* WinoMedia V6.5 */
+:root{--v:#561EE3;--l:#D9ABEC;--c:#EC635D;--d:#18151F;--display:Unbounded,Arial,sans-serif;--heading:'Space Grotesk',Arial,sans-serif;--body:Inter,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#000;background:#fff;font-family:var(--body)}a{color:inherit}header{display:flex;justify-content:space-between;align-items:center;padding:24px 4vw;gap:20px;background:var(--v);color:white}header>a{text-decoration:none}header svg{width:185px;display:block}.signature{display:block;font-size:11px;margin-top:5px;letter-spacing:.05em}nav{display:flex;gap:28px;align-items:center}nav a{text-decoration:none;font-size:14px;font-weight:bold}.cta{display:inline-block;background:var(--v);color:white;padding:16px 23px;text-decoration:none;font-weight:bold}header .cta,.hero .cta{background:white;color:black}button{font:inherit;cursor:pointer}#menu{display:none}
+.hero{background:var(--v);color:white;padding:2vw 4vw 4vw;position:relative;overflow:hidden;isolation:isolate}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:bold;text-transform:uppercase}.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,10.7vw,180px);line-height:.96;letter-spacing:-.075em;margin:3vw 0 4vw;position:relative;z-index:2}.hero h1 span{display:block;width:max-content;max-width:100%}.hero h1 .small,.hero h1 .big{color:#000}.hero h1 .big,.hero h1 .ideas{margin-left:auto}.hero-bottom{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:30px;border-top:1px solid #ffffff70;padding-top:22px}.hero-bottom p{font-size:clamp(18px,2.1vw,29px);max-width:620px;line-height:1.3;margin:0}.strip{background:black;color:white;padding:18px 5vw;display:flex;justify-content:space-between;gap:12px;font-weight:bold;letter-spacing:.05em}
+.section{padding:7vw 5vw}.services{background:#fff}.lilac{background:var(--l)}h2,h3,summary{font-family:var(--heading)}h2{font-size:clamp(40px,6.5vw,100px);letter-spacing:-.065em;line-height:.95;margin:22px 0 35px}.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw}.intro{font-size:clamp(19px,2.2vw,30px);line-height:1.35;max-width:650px}details{border-top:1px solid black;padding:20px 0}details:last-child{border-bottom:1px solid black}summary{cursor:pointer;font-size:clamp(18px,2vw,30px);font-weight:bold;list-style:none;display:flex;justify-content:space-between;gap:10px}summary:after{content:'+'}details[open] summary:after{content:'−'}details p{line-height:1.5;max-width:550px}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tile{min-height:280px;aspect-ratio:4/5;padding:24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.tile strong{font-size:clamp(28px,4vw,65px);line-height:.95;letter-spacing:-.06em;transition:transform .25s}.tile:nth-child(1){background:var(--c)}.tile:nth-child(2){background:var(--v);color:white}.tile:nth-child(3){background:var(--d);color:white}.tile:hover strong{transform:translateY(-8px)}.dark{background:var(--d);color:white}.dark h2 span,.steps b{color:var(--l)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}.steps div{border-top:1px solid var(--l);padding-top:18px}.steps b{font-size:32px}.coral{background:var(--c)}footer{padding:30px 5vw;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--v);color:white}footer svg{width:170px}footer a{font-size:14px}.note{font-size:13px;line-height:1.5}.page{min-height:65vh}.page p{max-width:70ch;line-height:1.7}.page a{overflow-wrap:anywhere}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid currentColor;outline-offset:5px}#brief{display:grid;gap:16px;max-width:650px;margin-top:32px}#brief label{display:grid;gap:8px;font-weight:bold}#brief input,#brief textarea{font:inherit;border:1px solid black;background:white;padding:14px;width:100%;border-radius:0}#brief button{background:black;color:white;border:0;justify-self:start}
+@media(max-width:760px){header{flex-wrap:wrap;padding:18px 5vw}header svg{width:145px}#menu{display:block;background:transparent;color:white;border:1px solid white;padding:8px}nav{display:none;width:100%;flex-direction:column;align-items:start}nav.open{display:flex}.hero{padding:5vw 5vw 8vw}.hero h1{font-size:10.5vw;margin:7vw 0;line-height:1.02}.hero-bottom{align-items:start;flex-direction:column;gap:18px}.split,.tiles,.steps{grid-template-columns:1fr}.section{padding:55px 5vw}.tile{aspect-ratio:1.25;min-height:220px}.strip{font-size:12px}.strip span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-:root{--v:#561EE3;--l:#D9ABEC;--c:#EC635D;--d:#18151F}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#000;background:white;font-family:Arial,Helvetica,sans-serif}a{color:inherit}header{display:flex;justify-content:space-between;align-items:center;padding:25px 5vw;border-bottom:1px solid #000;gap:20px}header svg{width:200px;display:block}nav{display:flex;gap:28px;align-items:center}nav a{text-decoration:none;font-size:14px;font-weight:bold}.cta{display:inline-block;background:var(--v);color:white;padding:16px 23px;text-decoration:none;font-weight:bold}.hero{padding:5vw 5vw 4vw;position:relative;overflow:hidden}.eyebrow{font-size:12px;letter-spacing:.13em;font-weight:bold;text-transform:uppercase}h1{font-size:clamp(66px,12vw,190px);line-height:.83;letter-spacing:-.085em;margin:40px 0 36px;font-weight:900}h1 span{color:var(--v)}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px;max-width:1000px}.hero-bottom p{font-size:clamp(18px,2.1vw,29px);max-width:530px;line-height:1.3;margin:0}.art{position:absolute;right:6vw;top:12%;width:20vw;height:18vw;display:flex;align-items:center;justify-content:center;gap:8px;pointer-events:none}.pill{width:28%;height:82%;border-radius:100px;background:var(--l);transform:rotate(-25deg)}.pill:nth-child(2){background:var(--c);transform:rotate(25deg) translateY(15%)}.pill:nth-child(3){background:var(--v);transform:rotate(48deg) translateY(-15%)}.art{animation:float 5s ease-in-out infinite alternate}@keyframes float{to{transform:rotate(12deg) translateY(10px)}}.strip{background:var(--v);color:white;padding:18px 5vw;display:flex;justify-content:space-between;font-weight:bold;letter-spacing:.05em}.section{padding:7vw 5vw}.lilac{background:var(--l)}h2{font-size:clamp(40px,6.5vw,100px);letter-spacing:-.065em;line-height:.95;margin:22px 0 35px}.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw}.intro{font-size:clamp(19px,2.2vw,30px);line-height:1.35;max-width:650px}details{border-top:1px solid black;padding:20px 0}details:last-child{border-bottom:1px solid black}summary{cursor:pointer;font-size:clamp(18px,2vw,30px);font-weight:bold;list-style:none;display:flex;justify-content:space-between;gap:10px}summary:after{content:'+'}details[open] summary:after{content:'−'}details p{line-height:1.5;max-width:550px}.tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.tile{min-height:280px;aspect-ratio:4/5;padding:24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.tile strong{font-size:clamp(32px,4.2vw,65px);line-height:.95;letter-spacing:-.06em}.tile:nth-child(1){background:var(--c)}.tile:nth-child(2){background:var(--v);color:white}.tile:nth-child(3){background:var(--l)}.tile:hover strong{transform:translateY(-8px)}.tile strong{transition:transform .25s}.dark{background:var(--d);color:white}.dark h2 span{color:var(--l)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}.steps div{border-top:1px solid var(--l);padding-top:18px}.steps b{color:var(--l);font-size:32px}.coral{background:var(--c)}footer{padding:30px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer svg{width:170px}.note{font-size:13px;line-height:1.5}button{font:inherit;cursor:pointer}#menu{display:none}@media(max-width:760px){header{flex-wrap:wrap}header svg{width:155px}#menu{display:block;background:white;border:1px solid;padding:8px}nav{display:none;width:100%;flex-direction:column;align-items:start}nav.open{display:flex}.hero{padding-top:40px}h1{font-size:clamp(60px,13vw,100px);margin:30px 0}.art{position:relative;top:auto;right:auto;width:150px;height:110px;margin:15px 0 20px auto}.hero-bottom{align-items:start;flex-direction:column}.split,.tiles,.steps{grid-template-columns:1fr}.section{padding:55px 5vw}.tile{aspect-ratio:1.25;min-height:220px}.strip{font-size:12px}.strip span:last-child{display:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* =================================
+   WINOMEDIA V6.1 – MOTION EDITION
+   ================================= */
 
-header{background:var(--v);color:white;border:0;padding:24px 4vw}header .cta{background:white;color:black}header svg{width:185px} .hero{background:var(--v);padding:1vw 4vw 4vw;color:white;isolation:isolate}.hero .eyebrow{margin:0 0 1.5vw}.hero h1{font-family:Impact,'Arial Black',Arial,sans-serif;font-stretch:condensed;font-size:clamp(80px,15.8vw,245px);line-height:.78;letter-spacing:-.065em;margin:0 0 3vw;position:relative;z-index:2;pointer-events:none}.hero h1 span{display:block;width:max-content;color:white}.hero h1 .small,.hero h1 .big{color:black}.hero h1 .big,.hero h1 .ideas{margin-left:45%}.hero h1 .ideas{color:white}.sculpture{position:absolute;width:39%;left:2%;top:44%;z-index:1;animation:float 6s ease-in-out infinite alternate;pointer-events:none}.sculpture svg{width:100%;display:block}.orbit{position:absolute;right:7%;top:18%;font-size:clamp(60px,12vw,180px);color:var(--l);animation:spin 22s linear infinite;line-height:1;z-index:0}@keyframes spin{to{transform:rotate(360deg)}}.hero-bottom{position:relative;z-index:3;max-width:none;border-top:1px solid #ffffff70;padding-top:22px;align-items:center}.hero-bottom .cta{background:var(--l);color:black}.strip{background:black;color:white}footer{background:var(--v)}@media(max-width:700px){header{padding:18px 5vw}header svg{width:145px}.hero{padding:4vw 5vw 8vw}.hero h1{font-size:19vw;line-height:.83;margin:8vw 0 9vw}.hero h1 .big,.hero h1 .ideas{margin-left:29%}.sculpture{width:40%;left:-5%;top:37%}.orbit{right:4%;top:13%;font-size:13vw}.hero-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:18px}header nav{background:var(--v);color:white}header button{color:white;border-color:white}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+/* Rotierender Stern */
 
-header #menu{background:transparent;color:white}footer{color:white}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid currentColor;outline-offset:5px}.hero h1{font-size:clamp(70px,14vw,210px)}.hero h1 .big,.hero h1 .ideas{margin-left:42%}.hero h1 .ideas{letter-spacing:-.075em}.sculpture{top:40%;width:36%}.hero .orbit{right:9%;top:15%}#brief{display:grid;gap:16px;max-width:650px;margin-top:32px}#brief label{display:grid;gap:8px;font-weight:bold}#brief input,#brief textarea{font:inherit;border:1px solid black;background:white;padding:14px;width:100%;border-radius:0}#brief button{background:black;color:white;border:0;justify-self:start}#brief .note{margin:0}footer a{font-size:14px}header svg,footer svg{overflow:visible} @media(max-width:760px){.hero h1{font-size:17.5vw}.hero h1 .big,.hero h1 .ideas{margin-left:30%}.sculpture{width:33%;top:35%;left:0}.hero .orbit{font-size:12vw}header nav{width:100%}}
-:root{--display:'Anton',Impact,sans-serif;--heading:'Space Grotesk',Arial,sans-serif;--body:'Inter',Arial,sans-serif}body{font-family:var(--body)}h2,h3,summary{font-family:var(--heading)}.hero h1{font-family:var(--display);font-weight:400;letter-spacing:-.035em;font-size:clamp(60px,13.5vw,210px)}.hero h1 .ideas{letter-spacing:-.035em}.hero h1 span{max-width:100%}.page{min-height:65vh}.page p{max-width:70ch;line-height:1.7}.page a{overflow-wrap:anywhere}@media(max-width:760px){.hero h1{font-size:17vw}}
+.hero-star {
+  position: absolute;
+  left: 5%;
+  bottom: 43%;
+  width: clamp(30px, 4vw, 65px);
+  aspect-ratio: 1;
+  color: white;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-star svg {
+  display: block;
+  width: 100%;
+  animation: starRotate 14s linear infinite;
+}
+
+@keyframes starRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Bewegtes Textband */
+
+.strip {
+  display: block;
+  overflow: hidden;
+  padding: 18px 0;
+}
+
+.strip-track {
+  display: flex;
+  width: max-content;
+  animation: tickerMove 24s linear infinite;
+}
+
+.strip-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 5vw;
+  padding-right: 5vw;
+  white-space: nowrap;
+}
+
+.strip:hover .strip-track {
+  animation-play-state: paused;
+}
+
+@keyframes tickerMove {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Interaktive Buttons */
+
+.cta {
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+@media (hover: hover) {
+  .cta:hover {
+    transform: translateY(-4px);
+    box-shadow: 5px 5px 0 rgba(0,0,0,.25);
+  }
+
+  .tile:hover strong {
+    transform: translateY(-12px);
+  }
+}
+
+/* Creative Playground */
+
+.tile > span {
+  display: inline-block;
+  align-self: flex-start;
+  transition: transform .4s ease;
+}
+
+.tile:nth-child(2) > span {
+  animation: starRotate 14s linear infinite;
+}
+
+.tile:hover > span {
+  scale: 1.2;
+}
+
+/* Leistungen */
+
+summary::after {
+  transition: transform .3s ease;
+}
+
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+details[open] > p {
+  animation: detailReveal .4s ease both;
+}
+
+@keyframes detailReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll-Animationen */
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .section h2,
+    .section .intro,
+    .tile,
+    .steps > div {
+      animation: scrollReveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+
+@keyframes scrollReveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Kontaktpfeil */
+
+.contact-arrow {
+  display: inline-block;
+  animation: arrowMove 3s ease-in-out infinite;
+}
+
+@keyframes arrowMove {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(6px, -6px);
+  }
+}
+
+/* Mobile Anpassungen */
+
+@media (max-width: 760px) {
+  .hero-star {
+    left: 5%;
+    bottom: auto;
+    top: 25vw;
+    width: 25px;
+  }
+
+  .strip-group {
+    gap: 24px;
+    padding-right: 24px;
+  }
+
+  .strip-group span:last-child {
+    display: inline;
+  }
+
+  .strip-track {
+    animation-duration: 18s;
+  }
+}
+
+/* Barrierefreiheit */
+
+@media (prefers-reduced-motion: reduce) {
+  .strip-track {
+    width: 100%;
+  }
+
+  .strip-group {
+    flex-wrap: wrap;
+    white-space: normal;
+    padding: 0 5vw;
+    gap: 12px;
+  }
+
+  .strip-group[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* WinoMedia V6.2 – Mobile Optimierung */
+
+@media (max-width: 760px) {
+
+  .hero h1 {
+    font-size: 12vw;
+    line-height: 1.04;
+    letter-spacing: -.075em;
+    margin: 7vw 0 9vw;
+  }
+
+  
+
+  .hero-star {
+    width: 7vw;
+    left: 5%;
+    top: 39vw;
+    bottom: auto;
+  }
+
+  .hero-bottom {
+    padding-top: 24px;
+    gap: 20px;
+  }
+
+  #menu {
+    border: 1px solid rgba(255,255,255,.6);
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    transition: background .25s, color .25s;
+  }
+
+  #menu:hover,
+  #menu[aria-expanded="true"] {
+    background: white;
+    color: var(--v);
+  }
+
+  .hero .cta {
+    padding: 17px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+
+  .hero h1 {
+    font-size: 11.5vw;
+  }
+
+  
+
+  .hero-star {
+    top: 42vw;
+    width: 6vw;
+  }
+}
+
+
+/* V6.5 – Motion Identity */
+.hero .motion-identity {
+  position: absolute;
+  width: 25%;
+  left: 7%;
+  bottom: 17%;
+  z-index: 1;
+  pointer-events: none;
+}
+.hero .motion-identity svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  font-family: var(--heading, Arial, sans-serif);
+}
+.motion-brand-data { opacity: 1; animation: wmBrand 16s linear infinite; }
+.motion-content { opacity: 0; animation: wmContent 16s linear infinite; }
+.motion-growth { opacity: 0; animation: wmGrowth 16s linear infinite; }
+@keyframes wmBrand {
+  0%, 45% { opacity: 1; }
+  49%, 100% { opacity: 0; }
+}
+@keyframes wmContent {
+  0%, 49% { opacity: 0; transform: translateY(8px); }
+  53%, 70% { opacity: 1; transform: translateY(0); }
+  74%, 100% { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes wmGrowth {
+  0%, 74% { opacity: 0; }
+  78%, 96% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.motion-bar {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: wmMorph 16s ease-in-out infinite;
+}
+.motion-bar-one { --bar-height: .42; }
+.motion-bar-two { --bar-height: .72; }
+.motion-bar-three { --bar-height: 1; }
+@keyframes wmMorph {
+  0%, 20% { transform: scaleY(1); }
+  30%, 49% { transform: scaleY(var(--bar-height)); }
+  53%, 100% { transform: scaleY(1); }
+}
+.motion-grid { opacity: 0; animation: wmGrid 16s linear infinite; }
+@keyframes wmGrid {
+  0%, 20% { opacity: 0; }
+  30%, 49% { opacity: .15; }
+  53%, 100% { opacity: 0; }
+}
+.motion-label-brand { opacity: 1; animation: wmLabelBrand 16s linear infinite; }
+.motion-label-data { opacity: 0; animation: wmLabelData 16s linear infinite; }
+@keyframes wmLabelBrand {
+  0%, 20% { opacity: 1; }
+  24%, 100% { opacity: 0; }
+}
+@keyframes wmLabelData {
+  0%, 24% { opacity: 0; }
+  29%, 49% { opacity: 1; }
+  53%, 100% { opacity: 0; }
+}
+.motion-post {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wmPost 4s ease-in-out infinite;
+}
+@keyframes wmPost {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(-3deg) translateY(-5px); }
+}
+.motion-curve {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: wmCurve 16s linear infinite;
+}
+@keyframes wmCurve {
+  0%, 76% { stroke-dashoffset: 1; }
+  89%, 100% { stroke-dashoffset: 0; }
+}
+.motion-points { opacity: 0; animation: wmPoints 16s linear infinite; }
+@keyframes wmPoints {
+  0%, 89% { opacity: 0; }
+  92%, 100% { opacity: 1; }
+}
+.motion-progress {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: wmProgress 16s linear infinite;
+}
+@keyframes wmProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@media (max-width: 760px) {
+  .hero .motion-identity {
+    width: 32%;
+    left: 8%;
+    top: 43vw;
+    bottom: auto;
+  }
+}
+@media (max-width: 360px) {
+  .hero .motion-identity { width: 29%; top: 46vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-identity * { animation: none !important; }
+  .motion-brand-data, .motion-label-brand { opacity: 1; }
+  .motion-content, .motion-growth, .motion-grid,
+  .motion-label-data, .motion-progress { opacity: 0; }
+  .motion-bar { transform: none; }
+}
+
+/* =========================================
+   WINOMEDIA V6.6 – FREE MOTION
+   ========================================= */
+
+.motion-identity {
+  width: 28%;
+  left: 8%;
+  bottom: 17%;
+}
+
+.motion-identity svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Markante Beschriftungen */
+
+.motion-identity text {
+  font-family: var(--heading);
+  font-weight: 800;
+}
+
+/* Rotierender Stern */
+
+.hero-star {
+  left: 4%;
+  bottom: 46%;
+  width: clamp(25px, 3.5vw, 55px);
+}
+
+/* Mobile Optimierung */
+
+@media (max-width: 760px) {
+
+  .motion-identity {
+    width: 35%;
+    left: 6%;
+    top: 44vw;
+    bottom: auto;
+  }
+
+  .hero-star {
+    width: 5.5vw;
+    left: 4%;
+    top: 43vw;
+    bottom: auto;
+  }
+
+}
+
+/* Kleine Smartphones */
+
+@media (max-width: 360px) {
+
+  .motion-identity {
+    width: 32%;
+    left: 6%;
+    top: 46vw;
+  }
+
+  .hero-star {
+    width: 5vw;
+    top: 45vw;
+  }
+
+}
+
+/* =========================================
+   WINOMEDIA V6.7 – FINAL MOTION REFINEMENT
+   ========================================= */
+
+/* Elegante Kontur in Soft Lilac */
+
+.motion-bar-three {
+  stroke: #D9ABEC;
+  stroke-width: 5;
+}
+
+.motion-points circle:nth-child(2) {
+  stroke: #D9ABEC;
+  stroke-width: 4;
+}
+
+/* Mobile Feinschliff */
+
+@media (max-width: 760px) {
+
+  .motion-identity {
+    width: 41%;
+    left: 6%;
+    top: 45vw;
+    bottom: auto;
+  }
+
+  .motion-identity text {
+    font-size: 32px;
+  }
+
+  .motion-post text {
+    font-size: 34px;
+  }
+
+  .hero-star {
+    top: 50vw;
+    left: 4%;
+    width: 5vw;
+    bottom: auto;
+  }
+
+}
+
+/* Kleine Smartphones */
+
+@media (max-width: 360px) {
+
+  .motion-identity {
+    width: 37%;
+    top: 47vw;
+  }
+
+  .hero-star {
+    top: 52vw;
+    width: 4.5vw;
+  }
+
+}
